@@ -14,7 +14,6 @@ Building reliable web applications and backend systems.
 <a href="https://husnain.cc"><img src="https://img.shields.io/badge/Portfolio-husnain.cc-00C853?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
 <a href="https://www.linkedin.com/in/husnain-maroof-aa80212b5/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="mailto:husnainmaroof95@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-<a href="https://husnain.cc/resume"><img src="https://img.shields.io/badge/Resume-View-111111?style=for-the-badge&logo=readdotcv&logoColor=white" alt="Resume" /></a>
 
 </div>
 
@@ -45,11 +44,26 @@ More on **[husnain.cc](https://husnain.cc/#my-projects)**.
 
 ## Open source
 
-- **[Cezar](https://github.com/open-mercato/cezar/pulls?q=is%3Apr+author%3AHusnainMaroof)** · 4 pull requests, 1 merged
-- **[Paperclip](https://github.com/paperclipai/paperclip/pull/20633)** · pull request under review
-- **[Quran.com](https://github.com/quran/quran.com-frontend-next/pull/3366)** · pull requests under review
-- **[RepoSpine](https://github.com/HusnainMaroof/RepoSpine)** · co-developer
-- **[Warden](https://warden.blog)** · co-founder
+**Merged**
+
+- **[Moyasar React Native SDK](https://github.com/moyasar/moyasar-react-native/pull/49)**: pay buttons kept showing the first amount after it changed; fixed it and added the repo's first view tests.
+- **[Cezar](https://github.com/open-mercato/cezar/pull/1952)** · 1 merged, 3 in review: fixed a crash in the workflow Graph tab when several outcomes led to the same node.
+- **[rea](https://github.com/morluto/rea/pull/9393)**: consistent Windows file paths across the CLI and MCP server, plus a Windows CI test.
+- **[ContextGit](https://github.com/Prof-bilal/ContextGit/pull/7)**: moved the desktop AI agent workbench into the browser, with live terminals over WebSockets.
+
+**In review**
+
+- **[Paperclip](https://github.com/paperclipai/paperclip/pull/20633)**: the API rejects review steps naming an agent that doesn't exist with a clear 422.
+- **[Evidence](https://github.com/evidence-dev/evidence/pull/3381)** · 2 PRs: BigQuery date filters on TIMESTAMP/DATETIME, and a CLI hang on large ClickHouse responses.
+- **[Salla theme](https://github.com/SallaApp/theme-raed-react/pull/100)**: cut the chunk every page loads from 160 kB to 8.5 kB gzip.
+- **[Zid vitrin CLI](https://github.com/zidsa/vitrin-cli/pull/12)**: fixed a regex that hung the CLI at 100% CPU on bad input.
+- **[Quran.com](https://github.com/quran/quran.com-frontend-next/pull/3366)**: Continue Reading at the end of the last surah now goes back to Al-Fatiha.
+
+**Built**
+
+- **[Smurf](https://github.com/HusnainMaroof/smurf)** · creator: AI dev team orchestrator; a senior model plans, coding agents work in parallel git worktrees, every change tested and reviewed.
+- **[RepoSpine](https://github.com/HusnainMaroof/RepoSpine)** · co-developer: local-first codebase context engine for coding agents (CLI, MCP server, VS Code extension, SDK).
+- **[Warden](https://warden.blog)** · co-founder: fail-closed sandbox for MCP servers, limited to allowed files, hosts and env vars.
 
 ## Let's work together
 
