@@ -50,6 +50,7 @@ More on **[husnain.cc](https://husnain.cc/#my-projects)**.
 - **[Cezar](https://github.com/open-mercato/cezar/pull/1952)** · 1 merged, 3 in review: fixed a crash in the workflow Graph tab when several outcomes led to the same node.
 - **[rea](https://github.com/morluto/rea/pull/9393)**: consistent Windows file paths across the CLI and MCP server, plus a Windows CI test.
 - **[ContextGit](https://github.com/Prof-bilal/ContextGit/pull/7)**: moved the desktop AI agent workbench into the browser, with live terminals over WebSockets.
+- **[TensorPass AI Connect](https://github.com/tensorpass/aiconnect/pull/650)** · 2 merged, 2 in review: the [microphone kept listening](https://github.com/tensorpass/aiconnect/pull/650) after the chat closed, and the [OpenAPI inventory](https://github.com/tensorpass/aiconnect/pull/694) of the Claude Code skill dropped `$ref` parameters without a warning.
 
 **In review**
 
@@ -58,7 +59,7 @@ More on **[husnain.cc](https://husnain.cc/#my-projects)**.
 - **[Salla theme](https://github.com/SallaApp/theme-raed-react/pull/100)**: cut the chunk every page loads from 160 kB to 8.5 kB gzip.
 - **[Zid vitrin CLI](https://github.com/zidsa/vitrin-cli/pull/12)**: fixed a regex that hung the CLI at 100% CPU on bad input.
 - **[Quran.com](https://github.com/quran/quran.com-frontend-next/pull/3366)**: Continue Reading at the end of the last surah now goes back to Al-Fatiha.
-- **[TensorPass AI Connect](https://github.com/tensorpass/aiconnect/pull/650)** · 3 PRs: the [microphone kept listening](https://github.com/tensorpass/aiconnect/pull/650) after the chat closed, [plan checkout replaced the shop](https://github.com/tensorpass/aiconnect/pull/643) in an Android WebView, and [text files with a charset were refused](https://github.com/tensorpass/aiconnect/pull/652).
+- **[TensorPass AI Connect](https://github.com/tensorpass/aiconnect/pull/643)** · 2 PRs: [plan checkout replaced the shop](https://github.com/tensorpass/aiconnect/pull/643) in an Android WebView, and [text files with a charset were refused](https://github.com/tensorpass/aiconnect/pull/652).
 
 **Built**
 
